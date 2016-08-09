@@ -11,7 +11,7 @@
 
 ## 1. Installing and enabling it
 
-**Needs Godot 2.0 or newer**
+**Needs Godot 2.1 or newer**
 
 On your project's root, create an "addons" folder
 Copy the contents of SMRT-Godot's repo `/addons` to your project's `/addons` folder
