@@ -56,6 +56,7 @@ If everything went ok, you should see the button to open the SMRT-Editor.
 For more info about the editor, go to the [SMRT-Editor's page]
 (https://github.com/brunosxs/SMRT-Godot/wiki/SMRT-Editor)
 [[https://github.com/brunosxs/SMRT-Godot/blob/master/docs/images/editor.png]]
+
 1. Main menu: Create/Save/Load a new file
 2. Chapter Select
 3. Dialog Select
