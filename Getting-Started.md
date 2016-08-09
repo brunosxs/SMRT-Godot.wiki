@@ -16,7 +16,7 @@
 On your project's root, create an "addons" folder
 Copy the contents of SMRT-Godot's repo `/addons` to your project's `/addons` folder
 
-Open your project in Godot go to `Project Settings`, click on the `Plugins` tab and enable SMRT
+Open your project in Godot, go to `Project Settings`, click on the `Plugins` tab and enable SMRT
 
 ## 2. Insert the node SMRT-Dialog
 
