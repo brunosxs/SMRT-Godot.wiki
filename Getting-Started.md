@@ -67,6 +67,10 @@ For more info about the editor, go to the [SMRT-Editor's page]
 
 ## 5. Call it
 
+The basic syntax is: `SMRT.show_text(chapter, dialog, start_at)`
+
+The third parameter is optional, it lets you choose where to start the dialog.
+
 Easy-peasy:
 
 * Simplest of examples:
@@ -99,10 +103,9 @@ func no_contact(body):
 
 SMRT has 3 signals:
 
-1. `dialog_control(info)` By far the most important, it is fired whenever it finishes displaying a single text. The parameter passed is a dictionary with the following info:
+* `dialog_control(info)` By far the most important, it is fired whenever it finishes displaying a single text. The parameter passed is a dictionary with the following info:
 
 ```
-The signal dialog_control sends an array that has the following info:
 answer: if a question was answered, it will give the index of the button selected, otherwise it is null
 chapter: the chapter playing
 dialog: the dialog
@@ -111,6 +114,10 @@ total_text: the number of texts in a dialog
 ```
 If the player has answered a question, dialog_control is fired optionaly a second time on the same loop, passing the id of the answer selected.
 
-2. `finished_dialog` Fired when a dialog finishes
-3. `answer_selected` Fired when an answer is selected
+* `finished_dialog` Fired when a dialog finishes
+* `answer_selected` Fired when an answer is selected
 
+
+## 8. Tips:
+
+* **Break the flow**: If you want to end the dialog execution from any script, set the bool `on_dialog` to false.  Ex: `get_node("CanvasLayer/dialog").on_dialog = false`
