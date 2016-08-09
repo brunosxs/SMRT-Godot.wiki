@@ -1,3 +1,3 @@
 Welcome to the SMRT-Godot wiki!
 
-## Getting started:
+Have a look at the sidebar :)
