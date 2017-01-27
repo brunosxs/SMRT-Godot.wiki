@@ -114,10 +114,13 @@ total_text: the number of texts in a dialog
 ```
 If the player has answered a question, dialog_control is fired optionaly a second time on the same loop, passing the id of the answer selected.
 
-* `finished_dialog` Fired when a dialog finishes
+* `finished` Fired when an entire dialog finishes(not just a single text box)
 * `answer_selected` Fired when an answer is selected
 
 
 ## 8. Tips:
 
 * **Break the flow**: If you want to end the dialog execution from any script, set the bool `on_dialog` to false.  Ex: `get_node("CanvasLayer/dialog").on_dialog = false`
+* **Send text directly to SMRT**: If you want to show a single message without adding it to the language file, you just need to call `show_text(chapter,dialog)` with "single_text" as the chapter parameter, and write the string you want to show on the dialog parameter
+
+* *SMRT doesn't work when exported?*: See: [#1](/brunosxs/SMRT-Godot/issues/2)
