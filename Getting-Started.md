@@ -123,4 +123,4 @@ If the player has answered a question, dialog_control is fired optionaly a secon
 * **Break the flow**: If you want to end the dialog execution from any script, set the bool `on_dialog` to false.  Ex: `get_node("CanvasLayer/dialog").on_dialog = false`
 * **Send text directly to SMRT**: If you want to show a single message without adding it to the language file, you just need to call `show_text(chapter,dialog)` with "single_text" as the chapter parameter, and write the string you want to show on the dialog parameter
 
-* *SMRT doesn't work when exported?*: See: [#1](/brunosxs/SMRT-Godot/issues/2)
+* *SMRT doesn't work when exported?*: See: [#2](/brunosxs/SMRT-Godot/issues/2)
