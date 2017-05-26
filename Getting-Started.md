@@ -110,7 +110,7 @@ answer: if a question was answered, it will give the index of the button selecte
 chapter: the chapter playing
 dialog: the dialog
 last_text_index: the index of the last text
-total_text: the number of texts in a dialog	
+total_text: the number of texts in the current dialog	
 ```
 If the player has answered a question, dialog_control is fired optionaly a second time on the same loop, passing the id of the answer selected.
 
