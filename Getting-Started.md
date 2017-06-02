@@ -8,6 +8,10 @@
 >
 > A chapter is a collection of dialogs. This is really useful for modularizing dialogs and chars. If a character has a dialog "smalltalk "in chapter "Intro", it can have a completely different dialog, also called "smalltalk" in another chapter, if you keep the same schema.
 
+SMRT has the following methods/functions:
+
+> * `show_text(chapter, dialog, start_at) with it, you can display messages based on the language file which should be previously loaded. just insert the chapter name, dialog name (both strings)and an optional starting point for the dialog(an int based on the number of texts inside a dialog). If you wish to show a message that is not available on the language file, use `single_text` as the chapter argument and write the text in the dialog argument like so: `show_text("single_text", "Hello there! Itza me, MARIO!")`
+> * `stop()` forces SMRT to close whatever it is doing. It needs a frame before it is completely closed.
 
 ## 1. Installing and enabling it
 
@@ -120,7 +124,6 @@ If the player has answered a question, dialog_control is fired optionaly a secon
 
 ## 8. Tips:
 
-* **Break the flow**: If you want to end the dialog execution from any script, set the bool `on_dialog` to false.  Ex: `get_node("CanvasLayer/dialog").on_dialog = false`
 * **Send text directly to SMRT**: If you want to show a single message without adding it to the language file, you just need to call `show_text(chapter,dialog)` with "single_text" as the chapter parameter, and write the string you want to show on the dialog parameter
 
 * *SMRT doesn't work when exported?*: See: [#2](/brunosxs/SMRT-Godot/issues/2)
