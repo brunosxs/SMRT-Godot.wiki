@@ -10,7 +10,7 @@
 
 SMRT has the following methods/functions:
 
-> * `show_text(chapter, dialog, start_at) with it, you can display messages based on the language file which should be previously loaded. just insert the chapter name, dialog name (both strings)and an optional starting point for the dialog(an int based on the number of texts inside a dialog). If you wish to show a message that is not available on the language file, use `single_text` as the chapter argument and write the text in the dialog argument like so: `show_text("single_text", "Hello there! Itza me, MARIO!")`
+> * `show_text(chapter, dialog, start_at)` with it, you can display messages based on the language file which should be previously loaded. just insert the chapter name, dialog name (both strings)and an optional starting point for the dialog(an int based on the number of texts inside a dialog). If you wish to show a message that is not available on the language file, use "single_text" as the chapter argument and write the text in the dialog argument like so: `show_text("single_text", "Hello there! Itza me, MARIO!")`
 > * `stop()` forces SMRT to close whatever it is doing. It needs a frame before it is completely closed.
 
 ## 1. Installing and enabling it
