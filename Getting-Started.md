@@ -101,7 +101,7 @@ func no_contact(body):
 
 ## 6. Get info from it
 
-SMRT has 3 signals:
+SMRT has 2 useful signals:
 
 * `dialog_control(info)` By far the most important, it is fired whenever it finishes displaying a single text. The parameter passed is a dictionary with the following info:
 
@@ -115,7 +115,6 @@ total_text: the number of texts in the current dialog
 If the player has answered a question, dialog_control is fired optionaly a second time on the same loop, passing the id of the answer selected.
 
 * `finished` Fired when an entire dialog finishes(not just a single text box)
-* `answer_selected` Fired when an answer is selected
 
 
 ## 8. Tips:
