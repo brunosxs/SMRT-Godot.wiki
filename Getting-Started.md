@@ -78,7 +78,7 @@ Easy-peasy:
 `get_node("CanvasLayer/dialog").show_text("INTRO", "OLD MAN")`
 (Taken from the examples file)
 
-* A character interacts interacts with another(preventing that the event fires itself over and over):
+* A character interacts with another(preventing that the event fires itself over and over):
 
 ```python
 onready var SMRT = get_node("CanvasLayer/dialog")
